@@ -1,5 +1,7 @@
 body {
   font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
 }
 
 img {
@@ -8,6 +10,7 @@ img {
 }
 
 .title {
+  margin: 32px;
   font-size: 36px;
   font-weight: 900;
 }
@@ -24,3 +27,28 @@ img {
   justify-content: center;
   background: #eee;
 }
+
+.info {
+  display: flex;
+  width: 1000px;
+}
+
+.header {
+  width: 1000px;
+}
+
+/* .one {
+  display: flex;    
+}
+
+.two {
+  display: flex;
+}
+
+.three {
+  display: flex;  
+}
+
+.four {
+  display: flex;  
+} */
