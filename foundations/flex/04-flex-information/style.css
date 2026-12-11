@@ -13,6 +13,8 @@ img {
   margin: 32px;
   font-size: 36px;
   font-weight: 900;
+  display: flex;
+  justify-content: center;
 }
 
 /* do not edit this footer */
@@ -37,18 +39,37 @@ img {
   width: 1000px;
 }
 
-/* .one {
-  display: flex;    
+.one {
+  margin-right: 52px;
+  display: flex;
+  flex-wrap: wrap;  
+  justify-content: center;  
+  text-align: center;
+  text-wrap: wrap;
 }
 
 .two {
+  margin-right: 52px;
   display: flex;
+  flex-wrap: wrap; 
+  justify-content: center; 
+  text-align: center; 
+  text-wrap: wrap;
 }
 
 .three {
-  display: flex;  
+  margin-right: 52px;
+  display: flex; 
+  flex-wrap: wrap;   
+  justify-content: center;  
+  text-align: center;
+  text-wrap: wrap;
 }
 
 .four {
-  display: flex;  
-} */
+  display: flex; 
+  flex-wrap: wrap;   
+  justify-content: center; 
+  text-align: center; 
+  text-wrap: wrap;
+}
